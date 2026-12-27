@@ -1,0 +1,11 @@
+{
+  "rules": {},
+  "allowValues": {
+    "overused-font": []
+  },
+  "ignore": [
+    "tests",
+    "rules"
+  ],
+  "minScore": 90
+}

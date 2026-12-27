@@ -1,0 +1,6 @@
+node_modules/
+.heav3ns/
+.heav3ns-report.html
+coverage/
+*.log
+.DS_Store

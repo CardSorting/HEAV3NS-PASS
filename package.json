@@ -1,0 +1,37 @@
+{
+  "name": "heav3ns-pass",
+  "version": "1.0.0",
+  "description": "Distilled, zero-dependency design quality engine, deterministic anti-pattern & a11y linter, auto-fixer, and consolidated agent design skill.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "heav3n": "./bin/heav3n.mjs",
+    "hp": "./bin/heav3n.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/engine.mjs",
+    "./rules": "./src/rules/index.mjs",
+    "./color": "./src/color.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/heav3n.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:bun": "bun test tests/*.test.mjs",
+    "self-check": "node ./bin/heav3n.mjs check skill/ src/ --strict"
+  },
+  "keywords": [
+    "design-system",
+    "frontend-quality",
+    "anti-patterns",
+    "accessibility",
+    "wcag",
+    "linter",
+    "sarif",
+    "ai-agent-skill",
+    "ux"
+  ]
+}
